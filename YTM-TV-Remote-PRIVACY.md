@@ -7,7 +7,7 @@ YTM TV Remote is an independent Chrome extension for controlling the user's comp
 ## Data processed
 
 - **Local device information:** the TV device's local IPv4 address, subnet prefix and locally generated device identifiers, used to find and connect to the TV device. These values may be stored in `chrome.storage.sync` and may be synchronized between the user's Chrome installations by Google Chrome.
-- **The current YouTube Music tab:** only when the user explicitly selects "Send to TV", the extension accesses the active tab's YouTube Music URL, its video ID and the media element's playback position. These values are sent to the user's TV device to open the selected recording at the indicated moment. The extension does not continuously monitor other tabs, gather browsing history, read cookies or collect passwords.
+- **The current YouTube Music tab:** only when the user explicitly selects "Send to TV", the extension accesses the active tab's YouTube Music URL, its video ID, optional playlist/radio ID, playlist position and radio-start parameter, and the media element's playback position. These values are sent to the user's TV device to open the selected recording at the indicated moment. The extension does not continuously monitor other tabs, gather browsing history, read cookies or collect passwords.
 - **Playback information:** the extension receives the current song title, artist, artwork, queue, volume and playback time from the TV device, for display and control.
 - **Preferences:** the optional "pause source after transfer" setting can be saved through Chrome Sync.
 
@@ -45,7 +45,7 @@ YTM TV Remote jest niezależnym rozszerzeniem Chrome służącym do sterowania Y
 ## Przetwarzane dane
 
 - **Sieć lokalna:** adres IPv4 i prefiks podsieci dekodera oraz wygenerowane lokalnie identyfikatory urządzenia służące do wykrywania i łączenia z TV. Mogą być zapisywane przez `chrome.storage.sync` i synchronizowane między komputerami przy użyciu Chrome Sync.
-- **Aktywna karta YouTube Music:** tylko po wyraźnym kliknięciu "Puść na TV" rozszerzenie odczytuje adres URL aktywnej karty, identyfikator nagrania i aktualną pozycję odtwarzania. Dane są wysyłane do wskazanego dekodera. Rozszerzenie nie monitoruje stale innych kart, nie gromadzi historii przeglądania, haseł ani plików cookie.
+- **Aktywna karta YouTube Music:** tylko po wyraźnym kliknięciu "Puść na TV" rozszerzenie odczytuje adres URL aktywnej karty, identyfikator nagrania, opcjonalny identyfikator playlisty/radia, pozycję w playliście i parametr uruchomienia radia oraz aktualną pozycję odtwarzania. Dane są wysyłane do wskazanego dekodera. Rozszerzenie nie monitoruje stale innych kart, nie gromadzi historii przeglądania, haseł ani plików cookie.
 - **Odtwarzanie:** z dekodera pobierane są tytuł, wykonawca, okładka, kolejka, głośność i czas odtwarzania potrzebne do wyświetlenia sterowania.
 - **Preferencje:** ustawienie opcjonalnego zatrzymania muzyki w Chrome po transferze może być synchronizowane przez Chrome Sync.
 
